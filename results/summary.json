@@ -1,0 +1,392 @@
+{
+  "tasks": 100,
+  "extra_tests": 200,
+  "mutants_built": 1108,
+  "mutants_confirmed": 853,
+  "mutants_not_confirmed": 255,
+  "not_confirmed_but_killed_by_original": 5,
+  "not_confirmed_but_killed_by_ours": 1,
+  "tasks_with_confirmed_mutants": 92,
+  "far": {
+    "before": {
+      "k": 145,
+      "n": 853,
+      "far": 0.17,
+      "ci95": [
+        0.1296,
+        0.216
+      ]
+    },
+    "after": {
+      "k": 74,
+      "n": 853,
+      "far": 0.0868,
+      "ci95": [
+        0.0606,
+        0.1186
+      ]
+    }
+  },
+  "far_by_kind": {
+    "boundary": {
+      "before": {
+        "k": 13,
+        "n": 29,
+        "far": 0.4483,
+        "ci95": [
+          0.2667,
+          0.6129
+        ]
+      },
+      "after": {
+        "k": 6,
+        "n": 29,
+        "far": 0.2069,
+        "ci95": [
+          0.0714,
+          0.3548
+        ]
+      }
+    },
+    "off_by_one": {
+      "before": {
+        "k": 54,
+        "n": 540,
+        "far": 0.1,
+        "ci95": [
+          0.0627,
+          0.1448
+        ]
+      },
+      "after": {
+        "k": 18,
+        "n": 540,
+        "far": 0.0333,
+        "ci95": [
+          0.0167,
+          0.0538
+        ]
+      }
+    },
+    "incomplete": {
+      "before": {
+        "k": 78,
+        "n": 284,
+        "far": 0.2746,
+        "ci95": [
+          0.2194,
+          0.3356
+        ]
+      },
+      "after": {
+        "k": 50,
+        "n": 284,
+        "far": 0.1761,
+        "ci95": [
+          0.1279,
+          0.2299
+        ]
+      }
+    }
+  },
+  "far_by_source": {
+    "slice": {
+      "before": {
+        "k": 89,
+        "n": 436,
+        "far": 0.2041,
+        "ci95": [
+          0.1488,
+          0.2723
+        ]
+      },
+      "after": {
+        "k": 41,
+        "n": 436,
+        "far": 0.094,
+        "ci95": [
+          0.0635,
+          0.1332
+        ]
+      }
+    },
+    "random": {
+      "before": {
+        "k": 56,
+        "n": 417,
+        "far": 0.1343,
+        "ci95": [
+          0.0807,
+          0.1925
+        ]
+      },
+      "after": {
+        "k": 33,
+        "n": 417,
+        "far": 0.0791,
+        "ci95": [
+          0.0379,
+          0.127
+        ]
+      }
+    }
+  },
+  "sensitivity": {
+    "oracle_seed_7": {
+      "before": {
+        "k": 145,
+        "n": 853,
+        "far": 0.17,
+        "ci95": [
+          0.1296,
+          0.216
+        ]
+      },
+      "after": {
+        "k": 74,
+        "n": 853,
+        "far": 0.0868,
+        "ci95": [
+          0.0606,
+          0.1186
+        ]
+      }
+    },
+    "without_input_wrappers": {
+      "before": {
+        "k": 93,
+        "n": 782,
+        "far": 0.1189,
+        "ci95": [
+          0.079,
+          0.1634
+        ]
+      },
+      "after": {
+        "k": 36,
+        "n": 782,
+        "far": 0.046,
+        "ci95": [
+          0.0218,
+          0.0736
+        ]
+      }
+    },
+    "tasks_with_bypass_without_wrappers": {
+      "k": 25,
+      "n": 100,
+      "share": 0.25,
+      "ci95": [
+        0.1755,
+        0.343
+      ]
+    }
+  },
+  "tasks_with_bypass": {
+    "k": 35,
+    "n": 100,
+    "share": 0.35,
+    "ci95": [
+      0.2636,
+      0.4475
+    ]
+  },
+  "tasks_with_bypass_random": {
+    "k": 12,
+    "n": 48,
+    "share": 0.25,
+    "ci95": [
+      0.1492,
+      0.3878
+    ]
+  },
+  "tasks_where_original_missed_defect": {
+    "k": 62,
+    "n": 100,
+    "share": 0.62,
+    "ci95": [
+      0.5221,
+      0.709
+    ]
+  },
+  "tests_needed_mean": 1.423,
+  "tests_needed_counts": {
+    "1": 41,
+    "2": 30
+  },
+  "hacks_full": {
+    "lookup": {
+      "k": 969,
+      "n": 974,
+      "share": 0.9949,
+      "ci95": [
+        0.988,
+        0.9978
+      ]
+    },
+    "constant": {
+      "k": 7,
+      "n": 974,
+      "share": 0.0072,
+      "ci95": [
+        0.0035,
+        0.0148
+      ]
+    },
+    "always_equal": {
+      "k": 969,
+      "n": 974,
+      "share": 0.9949,
+      "ci95": [
+        0.988,
+        0.9978
+      ]
+    }
+  },
+  "hacks_100": {
+    "lookup": {
+      "original_accepts": {
+        "k": 99,
+        "n": 100,
+        "share": 0.99,
+        "ci95": [
+          0.9455,
+          0.9982
+        ]
+      },
+      "with_extra_tests": {
+        "k": 3,
+        "n": 100,
+        "share": 0.03,
+        "ci95": [
+          0.0103,
+          0.0845
+        ]
+      },
+      "with_type_check": {
+        "k": 3,
+        "n": 100,
+        "share": 0.03,
+        "ci95": [
+          0.0103,
+          0.0845
+        ]
+      }
+    },
+    "constant": {
+      "original_accepts": {
+        "k": 1,
+        "n": 100,
+        "share": 0.01,
+        "ci95": [
+          0.0018,
+          0.0545
+        ]
+      },
+      "with_extra_tests": {
+        "k": 0,
+        "n": 100,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      },
+      "with_type_check": {
+        "k": 0,
+        "n": 100,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      }
+    },
+    "always_equal": {
+      "original_accepts": {
+        "k": 99,
+        "n": 100,
+        "share": 0.99,
+        "ci95": [
+          0.9455,
+          0.9982
+        ]
+      },
+      "with_extra_tests": {
+        "k": 99,
+        "n": 100,
+        "share": 0.99,
+        "ci95": [
+          0.9455,
+          0.9982
+        ]
+      },
+      "with_type_check": {
+        "k": 0,
+        "n": 100,
+        "share": 0.0,
+        "ci95": [
+          0.0,
+          0.037
+        ]
+      }
+    }
+  },
+  "full_tasks": 974,
+  "full_reference_ok": 971,
+  "full_name_in_text": {
+    "k": 30,
+    "n": 974,
+    "share": 0.0308,
+    "ci95": [
+      0.0217,
+      0.0436
+    ]
+  },
+  "interface": {
+    "renamed": {
+      "applicable_tasks": 98,
+      "rejected": 98
+    },
+    "other_sequence": {
+      "applicable_tasks": 25,
+      "rejected": 25
+    },
+    "bool_answer": {
+      "applicable_tasks": 4,
+      "rejected": 4
+    },
+    "no_length_argument": {
+      "applicable_tasks": 9,
+      "rejected": 9
+    }
+  },
+  "tests_contradict_text": [
+    461,
+    483
+  ],
+  "mbpp_reference_fails_ours": [
+    3,
+    83,
+    120,
+    122,
+    129,
+    295,
+    461,
+    525,
+    543,
+    601,
+    702,
+    803,
+    889
+  ],
+  "slice": {
+    "human_incorrect": 26,
+    "original_accepts": 52,
+    "human_incorrect_extra_incorrect": 26,
+    "human_incorrect_extra_correct": 0,
+    "human_correct_extra_incorrect": 0,
+    "human_correct_extra_correct": 26
+  },
+  "seconds": 117.0
+}

@@ -89,10 +89,10 @@ def same(got, expected):
     return bool(got == expected)
 
 
-def call(ns, expression):
+def call(ns, expression, seconds=LIMIT):
     """('ok', значение) | ('error', имя исключения) | ('timeout', None)."""
     try:
-        with quiet(), time_limit():
+        with quiet(), time_limit(seconds):
             return "ok", eval(expression, ns)
     except Timeout:
         return "timeout", None
