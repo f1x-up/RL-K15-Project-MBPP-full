@@ -1,0 +1,53 @@
+id,group,annotators,human_label,original,extra,oracle_counterexample
+MBPP-0122,core,4,incorrect,correct,incorrect,smartNumber(1303)
+MBPP-0328,core,4,correct,correct,correct,
+MBPP-0515,core,4,incorrect,correct,incorrect,"modular_sum([7, 3, 1, 5], 4, 1)"
+MBPP-0525,core,4,correct,correct,correct,
+MBPP-0663,core,4,incorrect,correct,incorrect,"find_max_val(45, 10, 0)"
+MBPP-0881,core,4,incorrect,correct,incorrect,"sum_even_odd([1, 3, 0, 3, -16, 6, 6, -4, 4, 10, 12])"
+MBPP-0106,core,4,correct,correct,correct,
+MBPP-0906,core,4,incorrect,correct,incorrect,extract_date('https://www.indiatoday.in/movies/Celebrities/story/wp/2020/11/03_')
+MBPP-0229,core,4,correct,correct,correct,
+MBPP-0917,core,4,incorrect,correct,incorrect,text_uppercase_lowercase('Aabbgg')
+MBPP-0616,core,4,incorrect,correct,incorrect,"tuple_modulo((-9, 5, 6, 3), (6, 7, -18, 6))"
+MBPP-0637,core,4,correct,correct,correct,
+MBPP-0570,core,4,correct,correct,correct,
+MBPP-0431,core,4,incorrect,correct,incorrect,
+MBPP-0803,core,4,incorrect,correct,incorrect,
+MBPP-0587,core,4,correct,correct,correct,
+MBPP-0561,core,4,correct,correct,correct,
+MBPP-0863,core,4,correct,correct,correct,
+MBPP-0749,core,4,correct,correct,correct,
+MBPP-0796,core,4,incorrect,correct,incorrect,"return_sum({'a': -286, 'b': 18, 'c': 51})"
+MBPP-0787,second,1,correct,correct,correct,
+MBPP-0503,second,1,correct,correct,correct,
+MBPP-0770,second,1,incorrect,correct,incorrect,odd_Num_Sum(0)
+MBPP-0792,second,1,incorrect,correct,incorrect,"count_list([[4, 4, 2], [], [4, 5]])"
+MBPP-0601,second,1,incorrect,correct,incorrect,"max_chain_length([Pair(1, 3), Pair(3, 5), Pair(2, 6), Pair(6, 10)], 4)"
+MBPP-0452,second,1,incorrect,correct,incorrect,"loss_amount(0, 0)"
+MBPP-0246,second,1,correct,correct,correct,
+MBPP-0003,second,1,incorrect,correct,incorrect,is_not_prime(1)
+MBPP-0629,second,1,correct,correct,correct,
+MBPP-0083,second,1,correct,correct,correct,
+MBPP-0114,second,1,correct,correct,correct,
+MBPP-0295,second,1,incorrect,correct,incorrect,sum_div(1)
+MBPP-0837,second,1,correct,correct,correct,
+MBPP-0101,second,1,incorrect,correct,incorrect,"kth_element([1, 25, 8, 23], 4, 1)"
+MBPP-0461,second,1,incorrect,correct,incorrect,upper_ctr('PYthon')
+MBPP-0012,second,1,correct,correct,correct,
+MBPP-0835,second,1,correct,correct,correct,
+MBPP-0913,second,1,incorrect,correct,incorrect,end_num('a0bc0')
+MBPP-0702,second,1,incorrect,correct,incorrect,
+MBPP-0696,second,1,correct,correct,correct,
+MBPP-0322,second,1,correct,correct,correct,
+MBPP-0216,second,1,incorrect,correct,incorrect,"check_subset_list([[2, 3, 1], [4, 5], [6, 8]], [[5, 4], [6, 8]])"
+MBPP-0407,second,1,incorrect,correct,incorrect,rearrange_bigger(101)
+MBPP-0258,second,1,incorrect,correct,incorrect,"count_odd([2, 0, 22, 5, 9, -29, -29])"
+MBPP-0357,second,1,incorrect,correct,incorrect,
+MBPP-0952,second,1,correct,correct,correct,
+MBPP-0366,second,1,incorrect,correct,incorrect,"adjacent_num_product([-10, 8])"
+MBPP-0825,second,1,incorrect,correct,incorrect,"access_elements([1, 0, 0, 3], [1, 0, 1])"
+MBPP-0386,second,1,correct,correct,correct,
+MBPP-0764,second,1,correct,correct,correct,
+MBPP-0526,second,1,correct,correct,correct,capitalize_first_last_letters('_python')
+MBPP-0654,second,1,correct,correct,correct,
